@@ -1,0 +1,29 @@
+# 临时文件
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# 用户特定文件（不要提交）
+USER.md
+
+# 记忆文件（用户自己生成）
+memory/
+
+# 配置文件（包含敏感信息）
+config/
+*.env
+*.json
+
+# 日志文件
+logs/
+*.log
+
+# 依赖
+node_modules/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
